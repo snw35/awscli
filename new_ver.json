@@ -2,10 +2,10 @@
   "version": 2,
   "data": {
     "AWS_CLI": {
-      "version": "2.42.6",
-      "gitref": "refs/tags/2.42.6",
-      "revision": "32e625846844431e5041c16010b5e3c80e4560a2",
-      "url": "https://github.com/aws/aws-cli/releases/tag/2.42.6"
+      "version": "2.43.3",
+      "gitref": "refs/tags/2.43.3",
+      "revision": "096c6da1aec806373789196f4c5a6b366dfbd257",
+      "url": "https://github.com/aws/aws-cli/releases/tag/2.43.3"
     },
     "BASE": {
       "version": "trixie-20261123-slim"
