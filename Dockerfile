@@ -8,10 +8,10 @@ RUN apt-get update \
   && apt clean
 
 # Install AWS CLI v2
-ENV AWS_CLI_VERSION 2.43.3
+ENV AWS_CLI_VERSION 2.43.7
 ENV AWS_CLI_URL https://awscli.amazonaws.com
 ENV AWS_CLI_FILENAME awscli-exe-linux-x86_64-${AWS_CLI_VERSION}.zip
-ENV AWS_CLI_SHA256 9308a3d27aa5f34985ed59ff79bfd29b5378d407eee9d507f86e8f8da5a17919
+ENV AWS_CLI_SHA256 392c068dbe744158b8d78b799d45ce2cab314718a59c52ca87f1a023351260c7
 
 RUN apt-get install -y \
     wget \
