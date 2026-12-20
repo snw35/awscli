@@ -1,4 +1,4 @@
-FROM debian:trixie-20261123-slim
+FROM debian:trixie-20261218-slim
 
 WORKDIR /opt
 
@@ -8,10 +8,10 @@ RUN apt-get update \
   && apt clean
 
 # Install AWS CLI v2
-ENV AWS_CLI_VERSION 2.43.7
+ENV AWS_CLI_VERSION 2.44.5
 ENV AWS_CLI_URL https://awscli.amazonaws.com
 ENV AWS_CLI_FILENAME awscli-exe-linux-x86_64-${AWS_CLI_VERSION}.zip
-ENV AWS_CLI_SHA256 392c068dbe744158b8d78b799d45ce2cab314718a59c52ca87f1a023351260c7
+ENV AWS_CLI_SHA256 3a82acac31f98f4d89e09ac9d2ced10ec21a1092608d433f5b4949bac2688aa5
 
 RUN apt-get install -y \
     wget \
